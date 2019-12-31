@@ -14,6 +14,7 @@ In save we
 collect the vpin_id and the dist_id
 
 changes we want to be able to make
+
 | change             | changing           |
 | ------------------ | ------------------ |
 | ChangeDistribution | dist_id            |
